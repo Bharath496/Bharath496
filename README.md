@@ -1,182 +1,272 @@
+<!-- Banner -->
 <h1 align="center">Hi 👋, I'm Bharath Karuppasamy</h1>
-<h3 align="center">AI & Machine Learning Student | Full Stack Developer | AI Enthusiast</h3>
+
+<h3 align="center">
+AI Engineer • Data Analyst • Full Stack Developer • Machine Learning Enthusiast
+</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&random=false&width=700&lines=Artificial+Intelligence+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Building+AI+Projects;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Data+Analyst+%7C+Power+BI+%7C+Python;Machine+Learning+Developer;Deep+Learning+Explorer;Full+Stack+Developer;Building+AI+Products+for+Real+World;Open+Source+Contributor+in+Progress;Always+Learning+Something+New+🚀"/>
+</p>
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=blueviolet&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/YOUR_USERNAME?logo=github&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME?affiliations=OWNER&style=for-the-badge"/>
+
 </p>
 
 ---
 
-## 🚀 About Me
+# 💫 About Me
 
-🎓 B.Sc Computer Science (Artificial Intelligence & Machine Learning)
+```python
+class Bharath:
 
-💡 Passionate about AI, Deep Learning and Full Stack Development
+    def __init__(self):
 
-🌱 Currently learning
+        self.name = "Bharath Karuppasamy"
 
-- Advanced Machine Learning
-- Deep Learning
-- Generative AI
-- Cloud Technologies
+        self.role = [
+            "AI Engineer",
+            "Data Analyst",
+            "Machine Learning Developer",
+            "Full Stack Developer"
+        ]
 
-💻 Love building real-world AI applications.
+        self.location = "Coimbatore, India"
 
-⚡ Always curious about solving problems using technology.
+        self.learning = [
+            "Generative AI",
+            "LLMs",
+            "Deep Learning",
+            "Data Engineering",
+            "Cloud AI"
+        ]
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Data Analytics",
+            "Automation",
+            "Computer Vision",
+            "Full Stack Applications"
+        ]
+
+    def life_goal(self):
+        return "Build intelligent products that solve real-world problems."
+```
 
 ---
 
-## 🌐 Connect With Me
+# 🚀 What I Do
 
-<p align="left">
+🤖 Develop AI-powered applications
+
+📊 Analyze business data to uncover insights
+
+📈 Build interactive dashboards using Power BI
+
+🧠 Train Machine Learning & Deep Learning models
+
+🌐 Develop modern Full Stack web applications
+
+⚡ Automate workflows using Python
+
+☁ Deploy applications on cloud platforms
+
+---
+
+# 📊 Data Analytics Skills
+
+✔ Data Cleaning
+
+✔ Data Visualization
+
+✔ Business Intelligence
+
+✔ Dashboard Development
+
+✔ Statistical Analysis
+
+✔ Predictive Analytics
+
+✔ Exploratory Data Analysis (EDA)
+
+### Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+<img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=PowerBI&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/Scikit Learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+
+</p>
+
+---
+
+# 💻 Tech Arsenal
+
+### Programming
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript,html,css"/>
+</p>
+
+### AI & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+</p>
+
+- Neural Networks
+- Regression
+- Decision Trees
+- Deep Learning
+
+### Web
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,git,github,postgres"/>
+</p>
+
+### Deployment
+
+Cloudflare Pages
+
+Hugging Face Spaces
+
+Streamlit
+
+GitHub Pages
+
+---
+
+# 🚀 Featured Projects
+
+## 🤖 AI Chatbot
+
+> AI-powered chatbot built using Prompt Engineering and deployed globally.
+
+🛠 HTML • CSS • JavaScript • Cloudflare
+
+---
+
+## 📈 Student Analytics Dashboard
+
+> Interactive dashboard for attendance, grades and academic insights.
+
+🛠 Python • Streamlit • HuggingFace
+
+---
+
+## 🎌 ANIMEHub
+
+> Modern Anime Discovery Platform using Jikan API.
+
+✔ Search
+
+✔ Filters
+
+✔ Character Profiles
+
+✔ Voice Actors
+
+✔ Studios
+
+---
+
+# 🎯 Currently Learning
+
+🧠 Generative AI
+
+🤖 LangChain
+
+⚡ LLM Applications
+
+☁ Azure AI
+
+📊 Advanced Power BI
+
+🐍 Data Engineering
+
+---
+
+# 🏆 GitHub Achievements
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&margin-w=15&margin-h=15"/>
+
+</p>
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
+
+---
+
+# 🌎 Connect With Me
+
+<p>
 
 <a href="https://linkedin.com/in/brk496">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="mailto:k.bharath6474@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 </p>
 
 ---
 
-# 💻 Tech Stack
+# 💭 Developer Philosophy
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,javascript,html,css"/>
-</p>
-
-### AI / ML
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-</p>
-
-- Scikit-Learn
-- Pandas
-- NumPy
-
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,git,github,postgres"/>
-</p>
-
-### Tools
-
-- Power BI
-- Excel
-- Cloudflare Pages
-- Streamlit
-- Hugging Face Spaces
+> "Artificial Intelligence isn't here to replace humans.
+> It's here to amplify human potential."
 
 ---
 
-# 🚀 Featured Projects
+<h2 align="center">
 
-## 🤖 AI Chatbot Web Application
+⚡ Turning Data into Decisions
 
-✔ AI-powered chatbot
+🤖 Turning Ideas into AI
 
-✔ Prompt Engineering
+🚀 Turning Code into Impact
 
-✔ Cloudflare Pages Deployment
-
----
-
-## 🎓 Student Dashboard
-
-✔ Attendance Tracking
-
-✔ Grade Analysis
-
-✔ Study Planner
-
-✔ Streamlit + Hugging Face
-
----
-
-## 🎌 ANIMEHub
-
-✔ Anime Discovery Platform
-
-✔ Search & Filters
-
-✔ Jikan API
-
-✔ Character & Trailer Viewer
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
-
-</p>
-
----
-
-## 📈 Contribution Graph
-
-[![Bharath's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=15)
-
----
-
-## 🛠 Currently Working On
-
-- 🤖 AI Powered Applications
-- 📚 Deep Learning Models
-- 🌐 Full Stack Projects
-- ☁️ Cloud Deployments
-
----
-
-## 🎯 Goals for 2026
-
-- 🚀 Build impactful AI products
-- 📖 Master Generative AI
-- 🌍 Contribute to Open Source
-- 💼 Secure an AI/ML Internship
-- ⭐ Grow as a Software Engineer
-
----
-
-## 👀 Profile Views
-
-<p align="left">
-
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat)
-
-</p>
-
----
-
-<h3 align="center">
-
-⭐ Thanks for visiting my profile! ⭐
-
-</h3>
+</h2>
