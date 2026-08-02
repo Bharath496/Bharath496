@@ -9,15 +9,9 @@ AI Engineer • Data Analyst • Full Stack Developer • Machine Learning Enthu
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Data+Analyst+%7C+Power+BI+%7C+Python;Machine+Learning+Developer;Deep+Learning+Explorer;Full+Stack+Developer;Building+AI+Products+for+Real+World;Open+Source+Contributor+in+Progress;Always+Learning+Something+New+🚀"/>
 </p>
 
-<p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=blueviolet&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?logo=github&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?affiliations=OWNER&style=for-the-badge"/>
-
-</p>
 
 ---
 
