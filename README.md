@@ -6,7 +6,9 @@
 
 <div align="center">
 
+  <a href="https://bharath496.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Bharath%20Karuppasamy&fontSize=42&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Data%20%7C%20Software&descAlignY=60&animation=fadeIn&color=0:0F172A,50:123B65,100:2563EB&fontColor=FFFFFF" alt="Bharath Karuppasamy — AI, data and software" />
+  </a>
 
   <a href="https://readme-typing-svg.herokuapp.com">
     <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+%26+Machine+Learning+Undergraduate;Building+useful+software+with+data+and+AI;Learning+by+designing%2C+building+and+testing" alt="Animated introduction" />
