@@ -18,6 +18,11 @@
   </p>
 
   <p>
+    <a href="https://bharath496.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT_MY_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio website"/></a>
+    <a href="https://github.com/Bharath496/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source code"/></a>
+  </p>
+
+  <p>
     <a href="https://www.linkedin.com/in/bharath-karuppasasmy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="mailto:k.bharath6474@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
     <a href="https://github.com/Bharath496?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-334155?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
