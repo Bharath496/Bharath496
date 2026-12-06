@@ -5,11 +5,13 @@
 -->
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./profile-banner-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.svg" />
-    <img src="./profile-banner-dark.svg" width="100%" alt="Bharath Karuppasamy — AI and Machine Learning builder, terminal-inspired profile banner" />
-  </picture>
+  <a href="https://bharath496.github.io/Portfolio/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./profile-banner-light.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.svg" />
+      <img src="./profile-banner-dark.svg" width="100%" alt="Bharath Karuppasamy — AI and Machine Learning builder, terminal-inspired profile banner" />
+    </picture>
+  </a>
   <br/>
   <a href="https://bharath496.github.io/Portfolio/"><strong>↗ ENTER PORTFOLIO</strong></a>
   &nbsp; / &nbsp;
