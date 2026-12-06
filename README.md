@@ -181,7 +181,7 @@ GitHub's own contribution calendar and activity feed are the reliable source for
 Have a project, internship opportunity, technical discussion, or a useful idea to exchange? Reach out through any of these channels.
 
 <div align="center">
-  <a href="mailto:k.bharath6474@gmail.com"><img src="https://img.shields.io/badge/EMAIL- D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:k.bharath6474@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/bharath-karuppasasmy/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Bharath496"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://github.com/Bharath496/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO_SOURCE-6C5CE7?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source repository"/></a>
