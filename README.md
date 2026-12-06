@@ -6,15 +6,6 @@
 
 <div align="center">
 
-</div>
-
-<div align="center">
-  <a href="https://github.com/Bharath496?tab=repositories">REPOSITORIES</a>
-  &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">LINKEDIN</a>
-  &nbsp; / &nbsp;
-  <a href="mailto:k.bharath6474@gmail.com">EMAIL</a>
-</div>
 
 <br/>
 
@@ -173,5 +164,13 @@ Currently, most of my attention goes into **AINUS** — a multi-domain intellige
 </div>
 
 <div align="center">
+
+<div align="center">
+  <a href="https://github.com/Bharath496?tab=repositories">REPOSITORIES</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">LINKEDIN</a>
+  &nbsp; / &nbsp;
+  <a href="mailto:k.bharath6474@gmail.com">EMAIL</a>
+
   <sub>Made with code, curiosity, and an unreasonable number of iterations.</sub>
 </div>
