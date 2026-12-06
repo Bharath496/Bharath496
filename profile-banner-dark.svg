@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Bharath Karuppasamy — developer profile</title>
+<desc id="desc">A futuristic developer command centre with a terminal, circuit paths and a neural network motif.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".58" stop-color="#0b1730"/><stop offset="1" stop-color="#17113a"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#06b6d4" stop-opacity=".23"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ba3c7" stroke-opacity=".09"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="430" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="430" rx="26" fill="url(#aura)"/>
+<rect width="1200" height="430" rx="26" fill="url(#grid)"/>
+<path d="M0 360H1200" stroke="#64748b" stroke-opacity=".18"/>
+<g opacity=".28" fill="none" stroke="#22d3ee" stroke-width="1.5">
+ <path d="M770 0V54H835V90H920M1200 80H1120V120H1070M1200 335H1090V300H1040"/>
+ <path d="M0 310H65V278H110V245H160"/>
+ <circle cx="835" cy="54" r="3" fill="#22d3ee"/><circle cx="1120" cy="80" r="3" fill="#22d3ee"/><circle cx="65" cy="310" r="3" fill="#22d3ee"/>
+</g>
+<g transform="translate(58 48)">
+ <rect width="1084" height="332" rx="17" fill="#07101f" fill-opacity=".82" stroke="#36506e" stroke-opacity=".85"/>
+ <path d="M0 49H1084" stroke="#36506e" stroke-opacity=".85"/>
+ <circle cx="25" cy="24" r="5" fill="#fb7185"/><circle cx="44" cy="24" r="5" fill="#fbbf24"/><circle cx="63" cy="24" r="5" fill="#34d399"/>
+ <text x="88" y="29" fill="#91a7c4" font-family="monospace" font-size="13">bharath@workspace: ~/profile — zsh</text>
+ <text x="1025" y="29" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="12">SESSION: ACTIVE</text>
+ <g transform="translate(44 98)">
+  <text x="0" y="0" fill="#22d3ee" font-family="monospace" font-size="14" letter-spacing="3">[ SYSTEM IDENTITY // 001 ]</text>
+  <text x="0" y="65" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="1">BHARATH</text>
+  <text x="0" y="119" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="1">KARUPPASAMY<span fill="#22d3ee">_</span></text>
+  <rect x="0" y="143" width="390" height="3" rx="1.5" fill="url(#cyan)"/>
+  <text x="0" y="180" fill="#cbd5e1" font-family="monospace" font-size="16">AI / ML UNDERGRADUATE  ·  BUILDER</text>
+  <text x="0" y="212" fill="#8194b2" font-family="monospace" font-size="13">Turning ideas into working systems.</text>
+ </g>
+ <g transform="translate(630 89)">
+  <rect width="410" height="205" rx="12" fill="#030814" stroke="#263b5a"/>
+  <text x="22" y="31" fill="#8194b2" font-family="monospace" font-size="12">~/bharath/profile.sh</text>
+  <text x="22" y="69" fill="#22d3ee" font-family="monospace" font-size="14">$ whoami</text>
+  <text x="143" y="69" fill="#e2e8f0" font-family="monospace" font-size="14">AI / ML builder</text>
+  <text x="22" y="103" fill="#22d3ee" font-family="monospace" font-size="14">$ focus --now</text>
+  <text x="143" y="103" fill="#e2e8f0" font-family="monospace" font-size="14">AI · Data · Systems</text>
+  <text x="22" y="137" fill="#22d3ee" font-family="monospace" font-size="14">$ stack --core</text>
+  <text x="143" y="137" fill="#e2e8f0" font-family="monospace" font-size="14">Python · JS · SQL</text>
+  <text x="22" y="171" fill="#22d3ee" font-family="monospace" font-size="14">$ status</text>
+  <text x="143" y="171" fill="#4ade80" font-family="monospace" font-size="14">BUILDING <tspan fill="#22d3ee">▮</tspan></text>
+ </g>
+ <g transform="translate(630 315)" font-family="monospace" font-size="11" fill="#64748b">
+  <text x="0" y="0">COIMBATORE, IN</text><text x="410" y="0" text-anchor="end">EST. IN CURIOSITY / POWERED BY COFFEE &amp; DEBUGGING</text>
+ </g>
+</g>
+</svg>
