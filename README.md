@@ -5,7 +5,7 @@
 -->
 
 <div align="center">
-  <img src="./profile-dashboard.svg" width="100%" alt="Bharath Karuppasamy — building AI and software systems" />
+
 </div>
 
 <div align="center">
