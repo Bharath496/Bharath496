@@ -1,268 +1,211 @@
-<!-- Banner -->
-<h1 align="center">Hi 👋, I'm Bharath Karuppasamy</h1>
+<!-- ===================== PROFILE HEADER ===================== -->
 
-<h3 align="center">
-AI Engineer • Data Analyst • Full Stack Developer • Machine Learning Enthusiast
-</h3>
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Data+Analyst+%7C+Power+BI+%7C+Python;Machine+Learning+Developer;Deep+Learning+Explorer;Full+Stack+Developer;Building+AI+Products+for+Real+World;Open+Source+Contributor+in+Progress;Always+Learning+Something+New+🚀"/>
-</p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Bharath+Karuppasamy;AI+%26+Machine+Learning+Enthusiast;Data+Analytics+%7C+Full+Stack+Development;Building+Useful+Technology+That+Matters" alt="Typing introduction" />
 
+  <p>
+    <strong>B.Sc. Artificial Intelligence & Machine Learning Student</strong>
+    <br />
+    Coimbatore, India
+  </p>
 
+  <p>
+    <a href="https://github.com/Bharath496">
+      <img src="https://img.shields.io/badge/GitHub-Bharath496-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    </a>
+    <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    </a>
+    <a href="mailto:k.bharath6474@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 
+  <img src="https://komarev.com/ghpvc/?username=Bharath496&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views" />
 
-
----
-
-# 💫 About Me
-
-```python
-class Bharath:
-
-    def __init__(self):
-
-        self.name = "Bharath Karuppasamy"
-
-        self.role = [
-            "AI Engineer",
-            "Data Analyst",
-            "Machine Learning Developer",
-            "Full Stack Developer"
-        ]
-
-        self.location = "Coimbatore, India"
-
-        self.learning = [
-            "Generative AI",
-            "LLMs",
-            "Deep Learning",
-            "Data Engineering",
-            "Cloud AI"
-        ]
-
-        self.interests = [
-            "Artificial Intelligence",
-            "Data Analytics",
-            "Automation",
-            "Computer Vision",
-            "Full Stack Applications"
-        ]
-
-    def life_goal(self):
-        return "Build intelligent products that solve real-world problems."
-```
+</div>
 
 ---
 
-# 🚀 What I Do
+## About Me
 
-🤖 Develop AI-powered applications
+I'm an undergraduate student pursuing **B.Sc. Artificial Intelligence and Machine Learning**, interested in building practical software that connects AI, data, and modern web technologies.
 
-📊 Analyze business data to uncover insights
+I enjoy taking an idea from a problem statement to a working application — exploring the architecture, building the interface, connecting the backend, testing the workflow, and improving the result.
 
-📈 Build interactive dashboards using Power BI
-
-🧠 Train Machine Learning & Deep Learning models
-
-🌐 Develop modern Full Stack web applications
-
-⚡ Automate workflows using Python
-
-☁ Deploy applications on cloud platforms
+- 🤖 Exploring Generative AI, LLM applications, and machine learning.
+- 📊 Interested in data analytics, visualization, and data-driven decisions.
+- 🌐 Building full-stack applications and useful digital products.
+- ⚙️ Learning through hands-on projects, experimentation, and iteration.
+- 🎯 **Goal:** Build intelligent products that solve real-world problems.
 
 ---
 
-# 📊 Data Analytics Skills
+## What I Work On
 
-✔ Data Cleaning
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Artificial Intelligence</h3>
+      <p>AI-powered applications, LLM integrations, prompt engineering, and machine learning concepts.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Data & Analytics</h3>
+      <p>Data preparation, exploratory analysis, visualization, dashboards, and extracting useful insights.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Full Stack Development</h3>
+      <p>Responsive web interfaces, API integration, backend services, databases, and application workflows.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Automation & Engineering</h3>
+      <p>Python-based automation, practical problem solving, deployment, and improving development workflows.</p>
+    </td>
+  </tr>
+</table>
 
-✔ Data Visualization
+---
 
-✔ Business Intelligence
+## Tech Stack
 
-✔ Dashboard Development
-
-✔ Statistical Analysis
-
-✔ Predictive Analytics
-
-✔ Exploratory Data Analysis (EDA)
-
-### Tools
+### Languages & Web
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=PowerBI&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/Scikit Learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
-
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs" alt="Programming and web technologies" />
 </p>
 
----
-
-# 💻 Tech Arsenal
-
-### Programming
+### AI, Data & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c,javascript,html,css"/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,postgres,sqlite" alt="AI and backend technologies" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-### AI & Machine Learning
+### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,cloudflare,vercel" alt="Tools and platforms" />
+  <img src="https://img.shields.io/badge/Streamlit-App%20Development-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-AI%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 </p>
 
-- Neural Networks
-- Regression
-- Decision Trees
-- Deep Learning
+---
 
-### Web
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Assistant</h3>
+      <p>A web and desktop AI assistant with conversational interaction, live web knowledge, memory features, and tool integrations.</p>
+      <p><strong>Built with:</strong> Python, FastAPI, React, TypeScript, SQLite, Hugging Face</p>
+      <p>
+        <a href="https://github.com/Bharath496/AI-Assistant">
+          <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github" alt="AI Assistant source code" />
+        </a>
+        <a href="https://4142be0b.aiass-5xd.pages.dev/">
+          <img src="https://img.shields.io/badge/Live-Demo-0EA5E9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="AI Assistant live demo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 EDU_ONE</h3>
+      <p>A multi-institution college workspace concept for academic administration, campus operations, communication, and role-based workflows.</p>
+      <p><strong>Built with:</strong> Next.js, TypeScript, FastAPI, PostgreSQL</p>
+      <p>
+        <a href="https://github.com/Bharath496/EDU_ONE">
+          <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github" alt="EDU ONE source code" />
+        </a>
+        <a href="https://edu-one-eta.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Demo-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="EDU ONE demo" />
+        </a>
+      </p>
+      <sub>Hosted demo; institutional production readiness and backend integrations remain separate release requirements.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎌 AnimeHub</h3>
+      <p>An anime discovery web application with search, genre filters, sorting, detailed information, characters, voice actors, and recommendations.</p>
+      <p><strong>Built with:</strong> HTML, CSS, JavaScript, Jikan API v4</p>
+      <p>
+        <a href="https://github.com/Bharath496/Animekin">
+          <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github" alt="AnimeHub source code" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 More Experiments</h3>
+      <p>I also use smaller repositories to practise programming, test ideas, and explore different application concepts.</p>
+      <p>
+        <a href="https://github.com/Bharath496?tab=repositories">
+          <img src="https://img.shields.io/badge/Explore-All%20Repositories-334155?style=for-the-badge&logo=github" alt="All repositories" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Current Learning Focus
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,git,github,postgres"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-Exploring-7C3AED?style=flat-square" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/LLM%20Applications-Exploring-7C3AED?style=flat-square" alt="LLM applications" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-Learning-2563EB?style=flat-square" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Data%20Engineering-Learning-2563EB?style=flat-square" alt="Data Engineering" />
+  <img src="https://img.shields.io/badge/Cloud%20AI-Learning-0891B2?style=flat-square" alt="Cloud AI" />
 </p>
 
-### Deployment
-
-Cloudflare Pages
-
-Hugging Face Spaces
-
-Streamlit
-
-GitHub Pages
+I focus on learning by building: understanding a concept, applying it in a project, testing what works, and documenting what I improve.
 
 ---
 
-# 🚀 Featured Projects
+## GitHub Overview
 
-## 🤖 AI Chatbot
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bharath496&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Bharath's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bharath496&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+</div>
 
-> AI-powered chatbot built using Prompt Engineering and deployed globally.
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Bharath496&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
 
-🛠 HTML • CSS • JavaScript • Cloudflare
+## Contribution Activity
 
----
-
-## 📈 Student Analytics Dashboard
-
-> Interactive dashboard for attendance, grades and academic insights.
-
-🛠 Python • Streamlit • HuggingFace
-
----
-
-## 🎌 ANIMEHub
-
-> Modern Anime Discovery Platform using Jikan API.
-
-✔ Search
-
-✔ Filters
-
-✔ Character Profiles
-
-✔ Voice Actors
-
-✔ Studios
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bharath496&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</div>
 
 ---
 
-# 🎯 Currently Learning
+## Connect
 
-🧠 Generative AI
-
-🤖 LangChain
-
-⚡ LLM Applications
-
-☁ Azure AI
-
-📊 Advanced Power BI
-
-🐍 Data Engineering
-
----
-
-# 🏆 GitHub Achievements
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&margin-w=15&margin-h=15"/>
-
-</p>
+<div align="center">
+  <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">
+    <img src="https://img.shields.io/badge/LinkedIn-Bharath%20Karuppasamy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:k.bharath6474@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Bharath496">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
 
 ---
 
-# 📊 GitHub Analytics
+<div align="center">
 
-<p align="center">
+  **Turning ideas into applications. Turning data into insight. Exploring AI through building.**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <sub>Thanks for visiting my profile.</sub>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
-
----
-
-# 🌎 Connect With Me
-
-<p>
-
-<a href="https://linkedin.com/in/brk496">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:k.bharath6474@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://bharath496.github.io/Portfolio/">
-</a>
-</p>
-
----
-
-# 💭 Developer Philosophy
-
-> "Artificial Intelligence isn't here to replace humans.
-> It's here to amplify human potential."
-
----
-
-<h2 align="center">
-
-⚡ Turning Data into Decisions
-
-🤖 Turning Ideas into AI
-
-🚀 Turning Code into Impact
-
-</h2>
+</div>
