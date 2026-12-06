@@ -1,218 +1,161 @@
-<!-- BHARATH496 // WEB-STYLE ENGINEERING PROFILE
-     GitHub-native layout: no scripts, custom CSS, or external widget dependency.
+<!--
+  BHARATH.K / PROFILE CONSOLE
+  Built for GitHub's README renderer: HTML + Markdown + SVG.
+  Dynamic cards are provided by github-readme-stats; GitHub renders contribution activity below this README.
 -->
 
 <div align="center">
-  <a href="https://bharath496.github.io/Portfolio/">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="./profile-banner-light.svg" />
-      <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.svg" />
-      <img src="./profile-banner-dark.svg" width="100%" alt="Bharath Karuppasamy — AI and software systems builder" />
-    </picture>
-  </a>
+  <img src="./profile-dashboard.svg" width="100%" alt="Bharath Karuppasamy — AI and software systems builder" />
 </div>
 
-<table>
-  <tr>
-    <td><strong>BHARATH.K / SYSTEMS PROFILE</strong></td>
-    <td align="right"><kbd>BUILD MODE: ACTIVE</kbd> &nbsp; <kbd>INDIA</kbd></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="#home">HOME</a> &nbsp;·&nbsp;
-      <a href="#work">PROJECTS</a> &nbsp;·&nbsp;
-      <a href="#architecture">ENGINEERING</a> &nbsp;·&nbsp;
-      <a href="#stack">STACK</a> &nbsp;·&nbsp;
-      <a href="#contact">CONTACT</a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="#overview">OVERVIEW</a>　·　
+  <a href="#projects">PROJECTS</a>　·　
+  <a href="#engineering">ENGINEERING</a>　·　
+  <a href="#toolbox">TOOLBOX</a>　·　
+  <a href="#connect">CONNECT</a>
+</div>
 
-<a id="home"></a>
+<br/>
 
 <table>
   <tr>
-    <td width="68%" valign="top">
-      <sub>01 / PROFILE</sub>
-      <h1>Building systems.<br/>Learning by shipping.</h1>
-      <p>I'm Bharath Karuppasamy, an undergraduate in Artificial Intelligence and Machine Learning. I build across applied AI, data workflows, backend services and web interfaces.</p>
-      <p>My focus is understanding the whole system: how data enters, how decisions are made, how software behaves under failure, and how the result can be tested.</p>
-      <a href="https://bharath496.github.io/Portfolio/"><strong>OPEN PORTFOLIO ↗</strong></a>
-      &nbsp; / &nbsp;
-      <a href="https://github.com/Bharath496?tab=repositories">ALL REPOSITORIES ↗</a>
+    <td width="62%" valign="top">
+      <h2 id="overview">Hey, I'm Bharath.</h2>
+      <p>I'm an undergraduate in Artificial Intelligence and Machine Learning, building software across applied AI, machine learning, data workflows and backend systems.</p>
+      <p>I care about the parts behind the interface: data contracts, system boundaries, failure handling, evaluation and whether a feature actually works.</p>
+      <p>
+        <a href="https://github.com/Bharath496?tab=repositories"><strong>Browse repositories ↗</strong></a>
+        &nbsp; · &nbsp;
+        <a href="mailto:k.bharath6474@gmail.com">Contact ↗</a>
+      </p>
     </td>
-    <td width="32%" valign="top">
-      <sub>LIVE IDENTITY</sub>
-      <pre>
-ROLE
-AI / ML UNDERGRAD
-
-INTERESTS
-Applied AI
-Machine Learning
-Data Systems
-Backend Engineering
-
-METHOD
-Understand
-  ↓
-Design
-  ↓
-Build
-  ↓
-Test
-  ↓
-Improve
-      </pre>
+    <td width="38%" valign="top">
+      <h3>◈ CURRENT SIGNAL</h3>
+      <table>
+        <tr><td><sub>IDENTITY</sub></td><td><strong>AI / ML STUDENT</strong></td></tr>
+        <tr><td><sub>BUILDING</sub></td><td><strong>AINUS</strong></td></tr>
+        <tr><td><sub>EXPLORING</sub></td><td><strong>ML · DATA · BACKEND</strong></td></tr>
+        <tr><td><sub>BASED IN</sub></td><td><strong>INDIA</strong></td></tr>
+        <tr><td><sub>MODE</sub></td><td><strong>LEARN / BUILD / TEST</strong></td></tr>
+      </table>
     </td>
   </tr>
 </table>
 
 ---
 
-<a id="work"></a>
-
-## 02 / SELECTED WORK
+<h2 id="projects">Selected systems <sub> / PROJECT INDEX</sub></h2>
 
 <table>
   <tr>
-    <td colspan="2">
-      <sub>01 — FLAGSHIP / ACTIVE DEVELOPMENT</sub>
-      <h2><a href="https://github.com/Bharath496/AINUS">AINUS</a></h2>
+    <td width="50%" valign="top">
+      <h3>01 / <a href="https://github.com/Bharath496/AINUS">AINUS</a></h3>
       <strong>Unified Personalized Intelligence Platform</strong>
-      <p>One shared intelligence foundation for personalized intelligence, early risk detection, adaptive learning and personalized anomaly detection. Industrial asset intelligence is the first implemented domain.</p>
-      <code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>PostgreSQL</code> <code>Scikit-learn</code> <code>PyTorch experiment</code>
-      <p><a href="https://github.com/Bharath496/AINUS">EXPLORE SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Bharath496/AINUS/tree/main/docs">READ ENGINEERING DOCS ↗</a></p>
+      <p>A shared intelligence foundation for personalized insights, early risk detection, adaptive learning and anomaly detection. Industrial asset intelligence is its first implemented domain.</p>
+      <sub>PYTHON · FASTAPI · SQLITE · POSTGRESQL · SCIKIT-LEARN</sub>
+      <p><a href="https://github.com/Bharath496/AINUS">SOURCE ↗</a>　<a href="https://github.com/Bharath496/AINUS/tree/main/docs">ENGINEERING DOCS ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / <a href="https://github.com/Bharath496/EDU_ONE">EDU_ONE</a></h3>
+      <strong>Multi-institution campus workspace</strong>
+      <p>Academic and campus operations with tenant-aware records, server-side role and scope checks, approval workflows and a separate demo experience.</p>
+      <sub>NEXT.JS · TYPESCRIPT · FASTAPI · POSTGRESQL</sub>
+      <p><a href="https://github.com/Bharath496/EDU_ONE">SOURCE ↗</a>　<a href="https://edu-one-eta.vercel.app/">FRONTEND DEMO ↗</a></p>
+      <sub>Demo and institutional API are separate; not represented as production-ready.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>02 — MULTI-TENANT APPLICATION</sub>
-      <h3><a href="https://github.com/Bharath496/EDU_ONE">EDU_ONE</a></h3>
-      <p>Institutional workspace for academic and campus operations, designed around tenant-aware data, server-side permissions and approval workflows.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code>
-      <p><a href="https://github.com/Bharath496/EDU_ONE">SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://edu-one-eta.vercel.app/">FRONTEND DEMO ↗</a></p>
-      <small>Demo and institutional API are separate. Not represented as production-ready.</small>
+      <h3>03 / <a href="https://github.com/Bharath496/AI-Assistant">AI ASSISTANT</a></h3>
+      <strong>Conversational assistant · web + desktop</strong>
+      <p>Provider-based inference, conversation memory, web retrieval and tool integrations across a browser interface and desktop client.</p>
+      <sub>PYTHON · FASTAPI · ELECTRON · REACT · SQLITE</sub>
+      <p><a href="https://github.com/Bharath496/AI-Assistant">SOURCE ↗</a>　<a href="https://4142be0b.aiass-5xd.pages.dev/">WEB APP ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <sub>03 — CONVERSATIONAL AI</sub>
-      <h3><a href="https://github.com/Bharath496/AI-Assistant">AI ASSISTANT</a></h3>
-      <p>Web and desktop conversational assistant with provider-based inference, live web knowledge, conversation memory and tool integration.</p>
-      <code>Python</code> <code>FastAPI</code> <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code>
-      <p><a href="https://github.com/Bharath496/AI-Assistant">SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://4142be0b.aiass-5xd.pages.dev/">WEB APP ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <sub>04 — API-DRIVEN FRONTEND</sub>
-      <h3><a href="https://github.com/Bharath496/Animekin">ANIMEKIN / ANIMEHUB</a></h3>
-      <p>Anime discovery interface powered by Jikan API v4, with catalogue search, genre filtering, sorting, trailers, cast details and recommendations.</p>
-      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>REST API</code>
-      <p><a href="https://github.com/Bharath496/Animekin">SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://bharath496.github.io/Animekin/">LIVE SITE ↗</a></p>
+      <h3>04 / <a href="https://github.com/Bharath496/Animekin">ANIMEKIN</a></h3>
+      <strong>Anime discovery interface</strong>
+      <p>API-driven catalogue with search, genre filtering, sorting, trailers, cast information and recommendations using Jikan API v4.</p>
+      <sub>HTML · CSS · JAVASCRIPT · REST API</sub>
+      <p><a href="https://github.com/Bharath496/Animekin">SOURCE ↗</a>　<a href="https://bharath496.github.io/Animekin/">LIVE SITE ↗</a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-<a id="architecture"></a>
-
-## 03 / ENGINEERING NOTES
+<h2 id="engineering">Under the hood <sub> / ENGINEERING NOTES</sub></h2>
 
 <table>
   <tr>
     <th align="left">SYSTEM</th>
-    <th align="left">ENGINEERING FOCUS</th>
-    <th align="left">EVIDENCE</th>
+    <th align="left">WHAT I'M WORKING THROUGH</th>
   </tr>
   <tr>
     <td><strong>AINUS</strong></td>
-    <td>Canonical event contracts, strict ingestion, idempotency, local-first writes, cloud outbox replication and reproducible benchmarks.</td>
-    <td><a href="https://github.com/Bharath496/AINUS/tree/main/docs">Docs ↗</a></td>
+    <td>Canonical event schemas, strict ingestion, idempotency, local-first persistence, retryable replication and reproducible model benchmarks.</td>
   </tr>
   <tr>
     <td><strong>EDU_ONE</strong></td>
-    <td>Tenant boundaries, server-side role/scope checks, versioned API, migrations and separation of demo data from institutional records.</td>
-    <td><a href="https://github.com/Bharath496/EDU_ONE/tree/main/docs">Docs ↗</a></td>
+    <td>Tenant isolation, server-side authorization, database migrations, audit events and clear separation between demo and institutional data.</td>
   </tr>
   <tr>
     <td><strong>AI ASSISTANT</strong></td>
-    <td>Provider abstraction, API routes, persistent conversation data, web retrieval and desktop/web delivery.</td>
-    <td><a href="https://github.com/Bharath496/AI-Assistant">Source ↗</a></td>
+    <td>Provider abstraction, conversation persistence, retrieval pipelines and web/desktop application boundaries.</td>
   </tr>
 </table>
 
 <details>
-  <summary><strong>How I approach a technical problem</strong></summary>
-
-  1. Define the problem and constraints before choosing tools.
-  2. Trace the data model and system boundaries.
-  3. Build the smallest end-to-end working path.
-  4. Test failure cases, repeated requests and invalid input.
-  5. Document what is implemented, what is experimental and what remains.
+  <summary><strong>My build loop</strong> — from problem to evidence</summary>
+  <br/>
+  <table>
+    <tr><td align="center"><strong>01</strong></td><td><strong>Investigate</strong><br/>Understand the user, problem, constraints and failure conditions.</td></tr>
+    <tr><td align="center"><strong>02</strong></td><td><strong>Model</strong><br/>Define data contracts, system boundaries and expected behaviour.</td></tr>
+    <tr><td align="center"><strong>03</strong></td><td><strong>Implement</strong><br/>Build a working end-to-end path before adding surface features.</td></tr>
+    <tr><td align="center"><strong>04</strong></td><td><strong>Verify</strong><br/>Test invalid input, edge cases, repeated requests and failure recovery.</td></tr>
+    <tr><td align="center"><strong>05</strong></td><td><strong>Explain</strong><br/>Document what works, what is experimental and what remains.</td></tr>
+  </table>
 </details>
 
 ---
 
-<a id="stack"></a>
-
-## 04 / TOOLKIT
+<h2 id="toolbox">Toolbox <sub> / THINGS I USE AND STUDY</sub></h2>
 
 <table>
-  <tr>
-    <td width="25%"><strong>LANGUAGES</strong></td>
-    <td>Python · Java · C · JavaScript · SQL</td>
-  </tr>
-  <tr>
-    <td><strong>AI / DATA</strong></td>
-    <td>Scikit-learn · Pandas · NumPy · Matplotlib · Seaborn</td>
-  </tr>
-  <tr>
-    <td><strong>WEB</strong></td>
-    <td>HTML · CSS · React · TypeScript</td>
-  </tr>
-  <tr>
-    <td><strong>BACKEND</strong></td>
-    <td>FastAPI · Flask · REST APIs</td>
-  </tr>
-  <tr>
-    <td><strong>DATABASES</strong></td>
-    <td>SQLite · PostgreSQL · MySQL</td>
-  </tr>
-  <tr>
-    <td><strong>TOOLS</strong></td>
-    <td>Git · GitHub · VS Code · Docker · Cloudflare Pages · Vercel</td>
-  </tr>
+  <tr><td width="22%"><strong>LANGUAGES</strong></td><td>Python · Java · C · JavaScript · SQL</td></tr>
+  <tr><td><strong>AI / DATA</strong></td><td>Scikit-learn · Pandas · NumPy · Matplotlib · Seaborn</td></tr>
+  <tr><td><strong>WEB</strong></td><td>HTML · CSS · React · TypeScript</td></tr>
+  <tr><td><strong>BACKEND</strong></td><td>FastAPI · Flask · REST APIs</td></tr>
+  <tr><td><strong>DATABASES</strong></td><td>SQLite · PostgreSQL · MySQL</td></tr>
+  <tr><td><strong>TOOLS</strong></td><td>Git · GitHub · VS Code · Docker · Vercel · Cloudflare Pages</td></tr>
 </table>
 
-<sub>Currently deepening: model evaluation, deep learning, backend reliability and production-quality testing. Tools listed here reflect learning and project use, not a claim of equal proficiency.</sub>
+<sub>Currently going deeper on model evaluation, deep learning, backend reliability and production-quality testing. Listed tools reflect learning and project use, not equal proficiency.</sub>
 
 ---
 
-<a id="contact"></a>
-
-## 05 / CONTACT
-
-<table>
-  <tr>
-    <td><strong>GITHUB</strong></td>
-    <td><a href="https://github.com/Bharath496">github.com/Bharath496</a></td>
-  </tr>
-  <tr>
-    <td><strong>LINKEDIN</strong></td>
-    <td><a href="https://www.linkedin.com/in/bharath-karuppasasmy/">linkedin.com/in/bharath-karuppasasmy</a></td>
-  </tr>
-  <tr>
-    <td><strong>PORTFOLIO</strong></td>
-    <td><a href="https://bharath496.github.io/Portfolio/">bharath496.github.io/Portfolio</a></td>
-  </tr>
-  <tr>
-    <td><strong>EMAIL</strong></td>
-    <td><a href="mailto:k.bharath6474@gmail.com">k.bharath6474@gmail.com</a></td>
-  </tr>
-</table>
+<h2>GitHub telemetry <sub> / PUBLIC ACTIVITY</sub></h2>
 
 <div align="center">
-  <sub>BHARATH.K / END OF PAGE</sub><br/>
-  <strong>Curiosity drives the investigation. Evidence validates the engineering.</strong>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bharath496&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="GitHub account statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bharath496&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages on GitHub" />
+</div>
+
+<div align="center">
+  <sub>Stats cards are fetched from GitHub Readme Stats. GitHub's own contribution activity appears below this profile README.</sub>
+</div>
+
+---
+
+<h2 id="connect">Connect <sub> / OPEN CHANNELS</sub></h2>
+
+<div align="center">
+  <a href="https://github.com/Bharath496">GITHUB</a>　·　
+  <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">LINKEDIN</a>　·　
+  <a href="mailto:k.bharath6474@gmail.com">EMAIL</a>
+  <br/><br/>
+  <sub>BHARATH.K / PROFILE SESSION END</sub>
+  <br/>
+  <strong>Curiosity starts the build. Evidence earns the result.</strong>
 </div>
