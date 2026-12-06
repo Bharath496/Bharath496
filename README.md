@@ -1,211 +1,172 @@
-<!-- ===================== PROFILE HEADER ===================== -->
+<!--
+  BHARATH KARUPPASAMY | GitHub Profile
+  GitHub renders Markdown/limited HTML only; theme variants below use GitHub's
+  dark/light visibility convention. No JavaScript is executed in this README.
+-->
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Bharath+Karuppasamy;AI+%26+Machine+Learning+Enthusiast;Data+Analytics+%7C+Full+Stack+Development;Building+Useful+Technology+That+Matters" alt="Typing introduction" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Bharath%20Karuppasamy&fontSize=42&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Data%20%7C%20Software&descAlignY=60&animation=fadeIn&color=0:0F172A,50:123B65,100:2563EB&fontColor=FFFFFF" alt="Bharath Karuppasamy — AI, data and software" />
+
+  <a href="https://readme-typing-svg.herokuapp.com">
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+%26+Machine+Learning+Undergraduate;Building+useful+software+with+data+and+AI;Learning+by+designing%2C+building+and+testing" alt="Animated introduction" />
+  </a>
 
   <p>
-    <strong>B.Sc. Artificial Intelligence & Machine Learning Student</strong>
-    <br />
+    <strong>B.Sc. Artificial Intelligence & Machine Learning</strong><br/>
     Coimbatore, India
   </p>
 
   <p>
-    <a href="https://github.com/Bharath496">
-      <img src="https://img.shields.io/badge/GitHub-Bharath496-181717?style=for-the-badge&logo=github" alt="GitHub" />
-    </a>
-    <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-    </a>
-    <a href="mailto:k.bharath6474@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
+    <a href="https://www.linkedin.com/in/bharath-karuppasasmy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:k.bharath6474@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://github.com/Bharath496?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-334155?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=Bharath496&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Bharath496&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## About Me
+## 01 / About
 
-I'm an undergraduate student pursuing **B.Sc. Artificial Intelligence and Machine Learning**, interested in building practical software that connects AI, data, and modern web technologies.
+I’m an undergraduate student pursuing **Artificial Intelligence and Machine Learning**, interested in building practical products where AI, data and software engineering meet.
 
-I enjoy taking an idea from a problem statement to a working application — exploring the architecture, building the interface, connecting the backend, testing the workflow, and improving the result.
+I enjoy the complete problem-solving loop: understanding a problem, exploring the data, shaping an approach, building an application, testing the workflow and improving the result.
 
-- 🤖 Exploring Generative AI, LLM applications, and machine learning.
-- 📊 Interested in data analytics, visualization, and data-driven decisions.
-- 🌐 Building full-stack applications and useful digital products.
-- ⚙️ Learning through hands-on projects, experimentation, and iteration.
-- 🎯 **Goal:** Build intelligent products that solve real-world problems.
+- **Focus:** Artificial intelligence, machine learning, data analytics and full-stack applications.
+- **Approach:** Project-led learning, experimentation and practical implementation.
+- **Exploring:** Generative AI, LLMs, deep learning, data engineering and cloud AI.
+- **North star:** Build intelligent products that solve real-world problems.
 
----
-
-## What I Work On
+## 02 / What I’m Interested In
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 Artificial Intelligence</h3>
-      <p>AI-powered applications, LLM integrations, prompt engineering, and machine learning concepts.</p>
+      <h3>🤖 AI & Machine Learning</h3>
+      Practical AI applications, LLM integrations, prompt engineering and machine learning workflows.
     </td>
     <td width="50%" valign="top">
       <h3>📊 Data & Analytics</h3>
-      <p>Data preparation, exploratory analysis, visualization, dashboards, and extracting useful insights.</p>
+      Data preparation, exploratory analysis, visualisation and turning information into useful insight.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Full Stack Development</h3>
-      <p>Responsive web interfaces, API integration, backend services, databases, and application workflows.</p>
+      <h3>🌐 Full-Stack Applications</h3>
+      Responsive interfaces, API integration, backend workflows and database-driven products.
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ Automation & Engineering</h3>
-      <p>Python-based automation, practical problem solving, deployment, and improving development workflows.</p>
+      <h3>⚙️ Automation & Engineering</h3>
+      Python-based problem solving, workflow automation, testing and deployment.
     </td>
   </tr>
 </table>
 
----
+## 03 / Technology
 
-## Tech Stack
-
-### Languages & Web
-
+<p><strong>Languages & Web</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs" alt="Programming and web technologies" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js&theme=light" alt="Python, Java, C, HTML, CSS and JavaScript"/>
 </p>
 
-### AI, Data & Backend
-
+<p><strong>AI, Data & Backend</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,postgres,sqlite" alt="AI and backend technologies" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,postgres,sqlite&theme=light" alt="PyTorch, TensorFlow, FastAPI, PostgreSQL and SQLite"/>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 </p>
 
-### Tools & Platforms
-
+<p><strong>Tools & Platforms</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,cloudflare,vercel" alt="Tools and platforms" />
-  <img src="https://img.shields.io/badge/Streamlit-App%20Development-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-AI%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,cloudflare,vercel&theme=light" alt="Git, GitHub, VS Code, Cloudflare and Vercel"/>
+  <img src="https://img.shields.io/badge/Streamlit-App%20Development-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-AI%20Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 </p>
 
----
-
-## Featured Projects
+## 04 / Selected Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 AI Assistant</h3>
-      <p>A web and desktop AI assistant with conversational interaction, live web knowledge, memory features, and tool integrations.</p>
-      <p><strong>Built with:</strong> Python, FastAPI, React, TypeScript, SQLite, Hugging Face</p>
-      <p>
-        <a href="https://github.com/Bharath496/AI-Assistant">
-          <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github" alt="AI Assistant source code" />
-        </a>
-        <a href="https://4142be0b.aiass-5xd.pages.dev/">
-          <img src="https://img.shields.io/badge/Live-Demo-0EA5E9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="AI Assistant live demo" />
-        </a>
-      </p>
+      <p>An AI assistant project focused on conversational interaction and practical AI workflows.</p>
+      <p><sub>Python · Streamlit · Gemini API</sub></p>
+      <a href="https://4142be0b.aiass-5xd.pages.dev/"><img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-2563EB?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Open AI Assistant demo"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🎓 EDU_ONE</h3>
-      <p>A multi-institution college workspace concept for academic administration, campus operations, communication, and role-based workflows.</p>
-      <p><strong>Built with:</strong> Next.js, TypeScript, FastAPI, PostgreSQL</p>
-      <p>
-        <a href="https://github.com/Bharath496/EDU_ONE">
-          <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github" alt="EDU ONE source code" />
-        </a>
-        <a href="https://edu-one-eta.vercel.app/">
-          <img src="https://img.shields.io/badge/Live-Demo-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="EDU ONE demo" />
-        </a>
-      </p>
-      <sub>Hosted demo; institutional production readiness and backend integrations remain separate release requirements.</sub>
+      <p>A multi-institution college platform concept for academic administration, campus operations, communication and role-based workflows.</p>
+      <p><sub>Web application · Role-based workflows</sub></p>
+      <a href="https://github.com/Bharath496/EDU_ONE"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="EDU_ONE source"/></a>
+      <a href="https://edu-one-eta.vercel.app/"><img src="https://img.shields.io/badge/OPEN_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="EDU_ONE demo"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🎌 AnimeHub</h3>
-      <p>An anime discovery web application with search, genre filters, sorting, detailed information, characters, voice actors, and recommendations.</p>
-      <p><strong>Built with:</strong> HTML, CSS, JavaScript, Jikan API v4</p>
-      <p>
-        <a href="https://github.com/Bharath496/Animekin">
-          <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github" alt="AnimeHub source code" />
-        </a>
-      </p>
+      <p>An anime discovery experience with search, genre filters, sorting and title details, powered by the Jikan API.</p>
+      <p><sub>HTML · CSS · JavaScript · Jikan API v4</sub></p>
+      <a href="https://bharath496.github.io/Animekin/"><img src="https://img.shields.io/badge/OPEN_LIVE_SITE-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="AnimeHub live site"/></a>
+      <a href="https://github.com/Bharath496/Animekin"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="AnimeHub source"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 More Experiments</h3>
-      <p>I also use smaller repositories to practise programming, test ideas, and explore different application concepts.</p>
-      <p>
-        <a href="https://github.com/Bharath496?tab=repositories">
-          <img src="https://img.shields.io/badge/Explore-All%20Repositories-334155?style=for-the-badge&logo=github" alt="All repositories" />
-        </a>
-      </p>
+      <h3>🧪 Experiments & Practice</h3>
+      <p>Smaller repositories for programming practice, prototypes and exploring new ideas.</p>
+      <a href="https://github.com/Bharath496?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-334155?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/></a>
     </td>
   </tr>
 </table>
 
----
-
-## Current Learning Focus
+## 05 / Learning Radar
 
 <p>
-  <img src="https://img.shields.io/badge/Generative%20AI-Exploring-7C3AED?style=flat-square" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/LLM%20Applications-Exploring-7C3AED?style=flat-square" alt="LLM applications" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-Learning-2563EB?style=flat-square" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/Data%20Engineering-Learning-2563EB?style=flat-square" alt="Data Engineering" />
-  <img src="https://img.shields.io/badge/Cloud%20AI-Learning-0891B2?style=flat-square" alt="Cloud AI" />
+  <img src="https://img.shields.io/badge/Generative_AI-Exploring-7C3AED?style=flat-square" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/LLMs-Exploring-7C3AED?style=flat-square" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-Learning-2563EB?style=flat-square" alt="Deep learning"/>
+  <img src="https://img.shields.io/badge/Data_Engineering-Learning-2563EB?style=flat-square" alt="Data engineering"/>
+  <img src="https://img.shields.io/badge/Cloud_AI-Learning-0891B2?style=flat-square" alt="Cloud AI"/>
 </p>
 
-I focus on learning by building: understanding a concept, applying it in a project, testing what works, and documenting what I improve.
+I learn by building: understand a concept, apply it to a project, test the result and improve what needs work.
 
----
-
-## GitHub Overview
+## 06 / GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bharath496&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Bharath's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bharath496&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Bharath496&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
+  <img src="https://github-readme-stats.vercel.app/api?username=Bharath496&show_icons=true&rank_icon=github&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=2563EB&icon_color=0EA5E9&text_color=64748B" alt="GitHub statistics" />
 
-## Contribution Activity
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bharath496&layout=compact&hide_border=true&langs_count=8&bg_color=00000000&title_color=2563EB&text_color=64748B" alt="Most used languages" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bharath496&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</div>
+  <br/>
 
----
+  <img src="https://streak-stats.demolab.com?user=Bharath496&hide_border=true&background=00000000&ring=2563EB&fire=F59E0B&currStreakLabel=2563EB&sideLabels=64748B&dates=64748B" alt="GitHub contribution streak" />
 
-## Connect
+  <br/>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/bharath-karuppasasmy/">
-    <img src="https://img.shields.io/badge/LinkedIn-Bharath%20Karuppasamy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:k.bharath6474@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Bharath496">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bharath496&bg_color=00000000&color=64748B&line=2563EB&point=0EA5E9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+
 </div>
 
 ---
 
 <div align="center">
 
-  **Turning ideas into applications. Turning data into insight. Exploring AI through building.**
+  ### Let’s connect
 
-  <sub>Thanks for visiting my profile.</sub>
+  <a href="https://www.linkedin.com/in/bharath-karuppasasmy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:k.bharath6474@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Bharath496"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+  <br/><br/>
+
+  **Building with curiosity. Improving through practice. Creating for impact.**
+
+  <sub>Thanks for stopping by.</sub>
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2563EB,50:123B65,100:0F172A" alt=""/>
 
 </div>
